@@ -368,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/Nikhil19904/Leetcode_Java/tree/master/0096-unique-binary-search-trees) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Nikhil19904/Leetcode_Java/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0162-find-peak-element](https://github.com/Nikhil19904/Leetcode_Java/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/Nikhil19904/Leetcode_Java/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Nikhil19904/Leetcode_Java/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/Nikhil19904/Leetcode_Java/tree/master/0300-longest-increasing-subsequence) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Nikhil19904/Leetcode_Java/tree/master/0449-serialize-and-deserialize-bst) |
@@ -583,4 +584,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Nikhil19904/Leetcode_Java/tree/master/3286-find-a-safe-walk-through-a-grid) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Nikhil19904/Leetcode_Java/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
